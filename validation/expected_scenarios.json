@@ -1,0 +1,17 @@
+{
+  "description": "Patterns deliberately planted by scripts/generate-data.ts. The analytics engine never reads this file; only the tests do.",
+  "scenarios": [
+    { "key": "S1", "what": "Roasted Vegetable Lasagne: negative feedback rises in the last 3 months across several locations", "expect": { "type": "quality_signal", "productId": "PRD-001" } },
+    { "key": "S1b", "what": "Roasted Vegetable Lasagne: purchase volume rises while negative feedback rises", "expect": { "type": "procurement_exposure", "productId": "PRD-001" } },
+    { "key": "S2", "what": "Barista Oat Drink: recurring availability complaints, alternatives exist", "expect": { "type": "availability_substitution", "productId": "PRD-026" } },
+    { "key": "S3", "what": "Chicken Caesar Wrap: unit price rises while ratings fall", "expect": { "type": "price_value", "productId": "PRD-011" } },
+    { "key": "S4", "what": "Greek Yoghurt Honey Pot: volume and negative feedback both rise", "expect": { "type": "procurement_exposure", "productId": "PRD-021" } },
+    { "key": "S5", "what": "SUP-007 is linked to quality complaints on products in several categories", "expect": { "type": "supplier_signal", "supplierId": "SUP-007" } },
+    { "key": "S6", "what": "Smoked Turkey Slices: catalogue and purchase records name different suppliers", "expect": { "type": "supplier_link_conflict", "productId": "PRD-072" } },
+    { "key": "S7", "what": "Garden Caesar Salad: much worse feedback at Riverside Campus", "expect": { "type": "location_issue", "productId": "PRD-061", "location": "Riverside Campus" } },
+    { "key": "S8", "what": "Duplicate catalogue records, duplicate feedback rows and duplicate transactions", "expect": { "type": "data_quality", "id": "data_quality:duplicates" } },
+    { "key": "S9", "what": "Missing or unknown supplier references", "expect": { "type": "data_quality", "id": "data_quality:supplier-references" } }
+  ],
+  "duplicates": { "catalogueRecords": 2, "feedbackRows": 12, "transactionRows": 16 },
+  "controls": { "maxFindings": 20 }
+}

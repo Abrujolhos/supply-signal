@@ -1,0 +1,103 @@
+product_id,product_name,category,subcategory,supplier_code,list_price,currency,status
+PRD-001,Roasted Vegetable Lasagne,Ready Meals,Pasta Meals,SUP-007,4.11,EUR,active
+PRD-002,Garden Penne Bake,Ready Meals,Pasta Meals,SUP-001,4.44,EUR,active
+PRD-003,Country Macaroni Gratin,Ready Meals,Pasta Meals,SUP-001,3.9,EUR,active
+PRD-004,Classic Tortellini Pot,Ready Meals,Pasta Meals,SUP-001,2.99,EUR,active
+PRD-005,Everyday Lasagne,Ready Meals,Pasta Meals,SUP-001,3.85,EUR,active
+PRD-006,Garden Curry Bowl,Ready Meals,Rice Meals,SUP-006,3.69,EUR,active
+PRD-007,Country Risotto,Ready Meals,Rice Meals,SUP-006,4.09,EUR,active
+PRD-008,Classic Jambalaya,Ready Meals,Rice Meals,SUP-006,2.85,EUR,active
+PRD-009,Garden Teriyaki Rice,Ready Meals,Rice Meals,SUP-006,4.44,EUR,active
+PRD-010,Signature Curry Bowl,Ready Meals,Rice Meals,SUP-001,2.78,EUR,active
+PRD-011,Chicken Caesar Wrap,Sandwiches & Wraps,Wraps,SUP-002,3.42,EUR,active
+PRD-012,Classic Falafel Wrap,Sandwiches & Wraps,Wraps,SUP-001,3.47,EUR,active
+PRD-013,Garden Tuna Wrap,Sandwiches & Wraps,Wraps,SUP-018,2.84,EUR,active
+PRD-014,Country Halloumi Wrap,Sandwiches & Wraps,Wraps,SUP-001,2.64,EUR,active
+PRD-015,Everyday Chicken Wrap,Sandwiches & Wraps,Wraps,SUP-018,2.03,EUR,active
+PRD-016,Classic Club Sandwich,Sandwiches & Wraps,Sandwiches,SUP-001,2.36,EUR,active
+PRD-017,Garden Egg Sandwich,Sandwiches & Wraps,Sandwiches,SUP-001,2.58,EUR,active
+PRD-018,Country Ham Sandwich,Sandwiches & Wraps,Sandwiches,SUP-001,3.02,EUR,active
+PRD-019,Classic Veggie Sandwich,Sandwiches & Wraps,Sandwiches,SUP-018,2.89,EUR,active
+PRD-020,Signature Club Sandwich,Sandwiches & Wraps,Sandwiches,SUP-018,2.57,EUR,active
+PRD-021,Greek Yoghurt Honey Pot,Dairy & Alternatives,Yoghurt,SUP-004,0.71,EUR,active
+PRD-022,Country Berry Yoghurt,Dairy & Alternatives,Yoghurt,SUP-025,1.09,EUR,active
+PRD-023,Classic Vanilla Yoghurt,Dairy & Alternatives,Yoghurt,SUP-004,1.92,EUR,active
+PRD-024,Garden Skyr Pot,Dairy & Alternatives,Yoghurt,SUP-004,0.81,EUR,active
+PRD-025,Everyday Greek Yoghurt Pot,Dairy & Alternatives,Yoghurt,SUP-025,0.77,EUR,active
+PRD-026,Barista Oat Drink 1L,Dairy & Alternatives,Plant Drinks,SUP-025,2.33,EUR,active
+PRD-027,Classic Soy Drink,Dairy & Alternatives,Plant Drinks,SUP-004,1.54,EUR,active
+PRD-028,Garden Almond Drink,Dairy & Alternatives,Plant Drinks,SUP-025,2.21,EUR,active
+PRD-029,Country Rice Drink,Dairy & Alternatives,Plant Drinks,SUP-004,0.95,EUR,active
+PRD-030,Signature Oat Drink,Dairy & Alternatives,Plant Drinks,SUP-025,1.59,EUR,active
+PRD-031,Classic Orange Juice,Beverages,Juices,SUP-010,1.4,EUR,active
+PRD-032,Garden Apple Juice,Beverages,Juices,SUP-010,1.42,EUR,active
+PRD-033,Country Berry Smoothie,Beverages,Juices,SUP-009,1.14,EUR,active
+PRD-034,Classic Mango Smoothie,Beverages,Juices,SUP-009,1.75,EUR,active
+PRD-035,Everyday Orange Juice,Beverages,Juices,SUP-009,0.86,EUR,active
+PRD-036,Garden Ground Coffee,Beverages,Hot Drinks,SUP-009,1.51,EUR,active
+PRD-037,Country Espresso Beans,Beverages,Hot Drinks,SUP-010,1.18,EUR,active
+PRD-038,Classic Breakfast Tea,Beverages,Hot Drinks,SUP-009,1.11,EUR,active
+PRD-039,Garden Hot Chocolate,Beverages,Hot Drinks,SUP-009,2.14,EUR,active
+PRD-040,Signature Ground Coffee,Beverages,Hot Drinks,SUP-009,1.24,EUR,active
+PRD-041,Country Sourdough Roll,Bakery,Bread,SUP-003,1.7,EUR,active
+PRD-042,Classic Seeded Loaf,Bakery,Bread,SUP-008,1.16,EUR,active
+PRD-043,Garden Ciabatta,Bakery,Bread,SUP-003,1.05,EUR,active
+PRD-044,Country Rye Bread,Bakery,Bread,SUP-008,0.54,EUR,active
+PRD-045,Everyday Sourdough Roll,Bakery,Bread,SUP-003,1.53,EUR,active
+PRD-046,Classic Butter Croissant,Bakery,Pastries,SUP-003,0.77,EUR,active
+PRD-047,Garden Cinnamon Bun,Bakery,Pastries,SUP-008,1.56,EUR,active
+PRD-048,Country Blueberry Muffin,Bakery,Pastries,SUP-003,0.41,EUR,active
+PRD-049,Classic Pain au Chocolat,Bakery,Pastries,SUP-008,0.75,EUR,active
+PRD-050,Signature Butter Croissant,Bakery,Pastries,SUP-008,1.12,EUR,active
+PRD-051,Garden Sea Salt Crisps,Snacks,Crisps & Nuts,SUP-017,1.61,EUR,active
+PRD-052,Country Mixed Nuts,Snacks,Crisps & Nuts,SUP-011,1.01,EUR,active
+PRD-053,Classic Lentil Chips,Snacks,Crisps & Nuts,SUP-017,0.89,EUR,active
+PRD-054,Garden Rice Crackers,Snacks,Crisps & Nuts,SUP-017,1.31,EUR,active
+PRD-055,Everyday Sea Salt Crisps,Snacks,Crisps & Nuts,SUP-011,1.41,EUR,active
+PRD-056,Country Oat Bar,Snacks,Bars,SUP-011,1.7,EUR,active
+PRD-057,Classic Protein Bar,Snacks,Bars,SUP-011,0.61,EUR,active
+PRD-058,Garden Fruit Bar,Snacks,Bars,SUP-017,1.14,EUR,active
+PRD-059,Country Granola Bite,Snacks,Bars,,1.13,EUR,active
+PRD-060,Signature Oat Bar,Snacks,Bars,SUP-011,1.49,EUR,active
+PRD-061,Garden Caesar Salad,Fresh Produce,Salads,SUP-005,2.94,EUR,active
+PRD-062,Garden Greek Salad,Fresh Produce,Salads,SUP-007,2.37,EUR,active
+PRD-063,Country Quinoa Salad,Fresh Produce,Salads,SUP-019,1.07,EUR,active
+PRD-064,Classic Coleslaw Pot,Fresh Produce,Salads,SUP-019,1.2,EUR,active
+PRD-065,Everyday Caesar Salad,Fresh Produce,Salads,SUP-019,1.68,EUR,active
+PRD-066,Garden Fruit Cup,Fresh Produce,Fruit,SUP-019,2.92,EUR,active
+PRD-067,Country Melon Slices,Fresh Produce,Fruit,SUP-005,2.8,EUR,active
+PRD-068,Classic Grape Pot,Fresh Produce,Fruit,,2.59,EUR,active
+PRD-069,Garden Apple Bag,Fresh Produce,Fruit,SUP-005,1.97,EUR,active
+PRD-070,Signature Fruit Cup,Fresh Produce,Fruit,SUP-019,1.15,EUR,active
+PRD-071,Country Chicken Breast,Proteins,Poultry,SUP-012,2.96,EUR,active
+PRD-072,Smoked Turkey Slices,Proteins,Poultry,SUP-012,5.3,EUR,active
+PRD-073,Garden Chicken Thigh,Proteins,Poultry,SUP-024,3.44,EUR,active
+PRD-074,Country Roast Chicken,Proteins,Poultry,SUP-015,2.24,EUR,active
+PRD-075,Everyday Chicken Breast,Proteins,Poultry,SUP-015,4.32,EUR,active
+PRD-076,Classic Salmon Fillet,Proteins,Seafood,SUP-015,5.48,EUR,active
+PRD-077,Garden Cod Portion,Proteins,Seafood,SUP-024,4.1,EUR,active
+PRD-078,Country Prawn Pot,Proteins,Seafood,SUP-024,4.72,EUR,active
+PRD-079,Classic Tuna Steak,Proteins,Seafood,SUP-024,4.05,EUR,active
+PRD-080,Signature Salmon Fillet,Proteins,Seafood,SUP-015,3.92,EUR,active
+PRD-081,Garden Carrot Cake,Desserts,Cakes,SUP-016,1.8,EUR,active
+PRD-082,Country Chocolate Brownie,Desserts,Cakes,SUP-022,1.05,EUR,active
+PRD-083,Classic Lemon Tart,Desserts,Cakes,SUP-022,2.47,EUR,active
+PRD-084,Garden Cheesecake Slice,Desserts,Cakes,SUP-022,1.36,EUR,active
+PRD-085,Everyday Carrot Cake,Desserts,Cakes,SUP-016,2.42,EUR,active
+PRD-086,Country Rice Pudding,Desserts,Chilled Desserts,SUP-007,2.17,EUR,active
+PRD-087,Classic Panna Cotta,Desserts,Chilled Desserts,SUP-016,2.48,EUR,active
+PRD-088,Garden Chocolate Mousse,Desserts,Chilled Desserts,SUP-016,1.61,EUR,active
+PRD-089,Country Fruit Crumble,Desserts,Chilled Desserts,SUP-022,1.34,EUR,active
+PRD-090,Signature Rice Pudding,Desserts,Chilled Desserts,SUP-016,1.55,EUR,active
+PRD-091,Classic House Vinaigrette,Sauces & Condiments,Dressings,SUP-021,0.5,EUR,active
+PRD-092,Garden Caesar Dressing,Sauces & Condiments,Dressings,SUP-021,1.07,EUR,active
+PRD-093,Country Yoghurt Dressing,Sauces & Condiments,Dressings,SUP-007,1.07,EUR,active
+PRD-094,Classic Soy Glaze,Sauces & Condiments,Dressings,SUP-014,1.09,EUR,active
+PRD-095,Everyday House Vinaigrette,Sauces & Condiments,Dressings,SUP-014,1.37,EUR,active
+PRD-096,Garden Tomato Sauce,Sauces & Condiments,Sauces,SUP-014,1.31,EUR,active
+PRD-097,Country Pesto Sauce,Sauces & Condiments,Sauces,SUP-021,1.38,EUR,active
+PRD-098,Classic Gravy Base,Sauces & Condiments,Sauces,SUP-014,0.94,EUR,active
+PRD-099,Garden Curry Paste,Sauces & Condiments,Sauces,SUP-014,1.41,EUR,active
+PRD-100,Signature Tomato Sauce,Sauces & Condiments,Sauces,SUP-021,0.67,EUR,active
+PRD-101,Roasted  Vegetable Lasagne,ready meals,Pasta Meals,,4.11,EUR,active
+PRD-102,BARISTA OAT DRINK 1L,dairy & alternatives,Plant Drinks,,2.33,EUR,active

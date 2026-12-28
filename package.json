@@ -1,0 +1,72 @@
+{
+  "name": "supply-signal",
+  "version": "0.9.0",
+  "description": "Links consumer feedback with procurement, product and supplier records and shows what is worth investigating, with the evidence behind each finding.",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abrujolhos/supply-signal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Abrujolhos/supply-signal/issues"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "data": "tsx scripts/generate-data.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "preview": "node scripts/serve.mjs",
+    "mcp": "node scripts/mcp.mjs",
+    "keys:import": "tsx scripts/import-keys.ts",
+    "ai:eval": "tsx scripts/eval-ai.mts",
+    "launch": "node scripts/launch.mjs",
+    "icon": "node scripts/make-icon.mjs",
+    "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-shortcut.ps1",
+    "e2e": "playwright test",
+    "postbuild": "node scripts/fix-export.mjs",
+    "examples": "tsx scripts/make-examples.ts",
+    "prebuild": "node scripts/copy-examples.mjs",
+    "predev": "node scripts/copy-examples.mjs",
+    "package": "npm run build && node scripts/make-package.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "lucide-react": "^1.90.0",
+    "mammoth": "^1.13.1",
+    "next": "16.5.1",
+    "papaparse": "^5.7.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3",
+    "tsx": "^4.23.15",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^24.19.5",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "^0.28.2",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "jszip": "^3.10.2",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,7 @@
+product_id,product_name,category,subcategory,supplier_code,list_price,currency,status
+P-201,Barista Oat Drink,Drinks,Plant Drinks,S-01,1.6,EUR,active
+P-202,Barista Soy Drink,Drinks,Plant Drinks,S-02,1.5,EUR,active
+P-203,Greek Yoghurt Pot,Dairy,Yoghurt,S-02,1.1,EUR,active
+P-204,Fruit Cup,Fresh,Fruit,S-03,1.8,EUR,active
+P-205,Caesar Salad,Fresh,Salads,S-03,3.2,EUR,active
+P-206,Apple Juice,Drinks,Juices,S-03,1.2,EUR,active

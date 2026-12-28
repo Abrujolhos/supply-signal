@@ -1,0 +1,137 @@
+feedback_id,date,location,product_code,product_name,score,comment
+FB-0001,2026-04-03,Northgate Campus,P-201,Barista Oat Drink,1,"Out of stock again, could not get it."
+FB-0002,2026-04-10,Harbour Point,P-201,Barista Oat Drink,5,Great flavour and a good portion for the price.
+FB-0003,2026-04-17,Riverside Campus,P-201,Barista Oat Drink,4,"Delicious, my favourite lunch option this week."
+FB-0004,2026-04-24,Summit Works,P-201,Barista Oat Drink,5,Fresh ingredients and lovely texture.
+FB-0005,2026-04-03,Northgate Campus,P-201,Barista Oat Drink,4,"Really tasty and fresh, would buy again."
+FB-0006,2026-04-10,Harbour Point,P-201,Barista Oat Drink,3,Fine for a quick lunch.
+FB-0007,2026-04-03,Riverside Campus,P-202,Barista Soy Drink,4,"Delicious, my favourite lunch option this week."
+FB-0008,2026-04-10,Summit Works,P-202,Barista Soy Drink,5,Fresh ingredients and lovely texture.
+FB-0009,2026-04-17,Northgate Campus,P-202,Barista Soy Drink,3,Fine for a quick lunch.
+FB-0010,2026-04-03,Harbour Point,P-203,Greek Yoghurt Pot,5,Great flavour and a good portion for the price.
+FB-0011,2026-04-10,Riverside Campus,P-203,Greek Yoghurt Pot,3,"Average option, does the job."
+FB-0012,2026-04-03,Summit Works,P-204,Fruit Cup,5,Fresh ingredients and lovely texture.
+FB-0013,2026-04-10,Northgate Campus,P-204,Fruit Cup,3,"It was okay, nothing special."
+FB-0014,2026-04-03,Harbour Point,P-205,Caesar Salad,5,Great flavour and a good portion for the price.
+FB-0015,2026-04-10,Riverside Campus,P-205,Caesar Salad,3,Fine for a quick lunch.
+FB-0016,2026-04-03,Summit Works,P-206,Apple Juice,5,Fresh ingredients and lovely texture.
+FB-0017,2026-04-10,Northgate Campus,P-206,Apple Juice,3,"Average option, does the job."
+FB-0018,2026-05-03,Harbour Point,P-201,Barista Oat Drink,2,"The shelf was empty, never available when I want it."
+FB-0019,2026-05-10,Riverside Campus,P-201,Barista Oat Drink,4,"Delicious, my favourite lunch option this week."
+FB-0020,2026-05-17,Summit Works,P-201,Barista Oat Drink,5,Fresh ingredients and lovely texture.
+FB-0021,2026-05-24,Northgate Campus,P-201,Barista Oat Drink,4,"Really tasty and fresh, would buy again."
+FB-0022,2026-05-03,Harbour Point,P-201,Barista Oat Drink,5,Great flavour and a good portion for the price.
+FB-0023,2026-05-10,Riverside Campus,P-201,Barista Oat Drink,3,"Average option, does the job."
+FB-0024,2026-05-03,Summit Works,P-202,Barista Soy Drink,5,Fresh ingredients and lovely texture.
+FB-0025,2026-05-10,Northgate Campus,P-202,Barista Soy Drink,4,"Really tasty and fresh, would buy again."
+FB-0026,2026-05-17,Harbour Point,P-202,Barista Soy Drink,3,"Average option, does the job."
+FB-0027,2026-05-03,Riverside Campus,P-203,Greek Yoghurt Pot,1,"Found it undercooked, very disappointing quality."
+FB-0028,2026-05-10,Summit Works,P-203,Greek Yoghurt Pot,3,"It was okay, nothing special."
+FB-0029,2026-05-03,Northgate Campus,P-204,Fruit Cup,1,The product was not fresh and looked spoiled.
+FB-0030,2026-05-10,Harbour Point,P-204,Fruit Cup,3,Fine for a quick lunch.
+FB-0031,2026-05-03,Riverside Campus,P-205,Caesar Salad,1,"Found it undercooked, very disappointing quality."
+FB-0032,2026-05-10,Summit Works,P-205,Caesar Salad,3,"Average option, does the job."
+FB-0033,2026-05-03,Northgate Campus,P-206,Apple Juice,1,The product was not fresh and looked spoiled.
+FB-0034,2026-05-10,Harbour Point,P-206,Apple Juice,3,"It was okay, nothing special."
+FB-0035,2026-06-03,Riverside Campus,P-201,Barista Oat Drink,1,"Sold out before noon, very frustrating."
+FB-0036,2026-06-10,Summit Works,P-201,Barista Oat Drink,2,"The shelf was empty, never available when I want it."
+FB-0037,2026-06-17,Northgate Campus,P-201,Barista Oat Drink,1,"Out of stock again, could not get it."
+FB-0038,2026-06-24,Harbour Point,P-201,Barista Oat Drink,5,Great flavour and a good portion for the price.
+FB-0039,2026-06-03,Riverside Campus,P-201,Barista Oat Drink,4,"Delicious, my favourite lunch option this week."
+FB-0040,2026-06-10,Summit Works,P-201,Barista Oat Drink,3,"It was okay, nothing special."
+FB-0041,2026-06-03,Northgate Campus,P-202,Barista Soy Drink,4,"Really tasty and fresh, would buy again."
+FB-0042,2026-06-10,Harbour Point,P-202,Barista Soy Drink,5,Great flavour and a good portion for the price.
+FB-0043,2026-06-17,Riverside Campus,P-202,Barista Soy Drink,3,"It was okay, nothing special."
+FB-0044,2026-06-03,Summit Works,P-203,Greek Yoghurt Pot,5,Fresh ingredients and lovely texture.
+FB-0045,2026-06-10,Northgate Campus,P-203,Greek Yoghurt Pot,3,Fine for a quick lunch.
+FB-0046,2026-06-03,Harbour Point,P-204,Fruit Cup,5,Great flavour and a good portion for the price.
+FB-0047,2026-06-10,Riverside Campus,P-204,Fruit Cup,3,"Average option, does the job."
+FB-0048,2026-06-03,Summit Works,P-205,Caesar Salad,5,Fresh ingredients and lovely texture.
+FB-0049,2026-06-10,Northgate Campus,P-205,Caesar Salad,3,"It was okay, nothing special."
+FB-0050,2026-06-03,Harbour Point,P-206,Apple Juice,5,Great flavour and a good portion for the price.
+FB-0051,2026-06-10,Riverside Campus,P-206,Apple Juice,3,Fine for a quick lunch.
+FB-0052,2026-07-03,Summit Works,P-201,Barista Oat Drink,2,"Out of stock again, could not get it."
+FB-0053,2026-07-10,Northgate Campus,P-201,Barista Oat Drink,1,"Sold out before noon, very frustrating."
+FB-0054,2026-07-17,Harbour Point,P-201,Barista Oat Drink,2,"The shelf was empty, never available when I want it."
+FB-0055,2026-07-24,Riverside Campus,P-201,Barista Oat Drink,4,"Delicious, my favourite lunch option this week."
+FB-0056,2026-07-03,Summit Works,P-201,Barista Oat Drink,5,Fresh ingredients and lovely texture.
+FB-0057,2026-07-10,Northgate Campus,P-201,Barista Oat Drink,3,Fine for a quick lunch.
+FB-0058,2026-07-03,Harbour Point,P-202,Barista Soy Drink,5,Great flavour and a good portion for the price.
+FB-0059,2026-07-10,Riverside Campus,P-202,Barista Soy Drink,4,"Delicious, my favourite lunch option this week."
+FB-0060,2026-07-17,Summit Works,P-202,Barista Soy Drink,3,Fine for a quick lunch.
+FB-0061,2026-07-03,Northgate Campus,P-203,Greek Yoghurt Pot,4,"Really tasty and fresh, would buy again."
+FB-0062,2026-07-10,Harbour Point,P-203,Greek Yoghurt Pot,3,"Average option, does the job."
+FB-0063,2026-07-03,Riverside Campus,P-204,Fruit Cup,4,"Delicious, my favourite lunch option this week."
+FB-0064,2026-07-10,Summit Works,P-204,Fruit Cup,3,"It was okay, nothing special."
+FB-0065,2026-07-03,Northgate Campus,P-205,Caesar Salad,4,"Really tasty and fresh, would buy again."
+FB-0066,2026-07-10,Harbour Point,P-205,Caesar Salad,3,Fine for a quick lunch.
+FB-0067,2026-07-03,Riverside Campus,P-206,Apple Juice,4,"Delicious, my favourite lunch option this week."
+FB-0068,2026-07-10,Summit Works,P-206,Apple Juice,3,"Average option, does the job."
+FB-0069,2026-08-03,Northgate Campus,P-201,Barista Oat Drink,1,"The shelf was empty, never available when I want it."
+FB-0070,2026-08-10,Harbour Point,P-201,Barista Oat Drink,2,"Out of stock again, could not get it."
+FB-0071,2026-08-17,Riverside Campus,P-201,Barista Oat Drink,1,"Sold out before noon, very frustrating."
+FB-0072,2026-08-24,Summit Works,P-201,Barista Oat Drink,5,Fresh ingredients and lovely texture.
+FB-0073,2026-08-03,Northgate Campus,P-201,Barista Oat Drink,4,"Really tasty and fresh, would buy again."
+FB-0074,2026-08-10,Harbour Point,P-201,Barista Oat Drink,3,"Average option, does the job."
+FB-0075,2026-08-03,Riverside Campus,P-202,Barista Soy Drink,4,"Delicious, my favourite lunch option this week."
+FB-0076,2026-08-10,Summit Works,P-202,Barista Soy Drink,5,Fresh ingredients and lovely texture.
+FB-0077,2026-08-17,Northgate Campus,P-202,Barista Soy Drink,3,"Average option, does the job."
+FB-0078,2026-08-03,Harbour Point,P-203,Greek Yoghurt Pot,5,Great flavour and a good portion for the price.
+FB-0079,2026-08-10,Riverside Campus,P-203,Greek Yoghurt Pot,3,"It was okay, nothing special."
+FB-0080,2026-08-03,Summit Works,P-204,Fruit Cup,5,Fresh ingredients and lovely texture.
+FB-0081,2026-08-10,Northgate Campus,P-204,Fruit Cup,3,Fine for a quick lunch.
+FB-0082,2026-08-03,Harbour Point,P-205,Caesar Salad,5,Great flavour and a good portion for the price.
+FB-0083,2026-08-10,Riverside Campus,P-205,Caesar Salad,3,"Average option, does the job."
+FB-0084,2026-08-03,Summit Works,P-206,Apple Juice,5,Fresh ingredients and lovely texture.
+FB-0085,2026-08-10,Northgate Campus,P-206,Apple Juice,3,"It was okay, nothing special."
+FB-0086,2026-09-03,Harbour Point,P-201,Barista Oat Drink,2,"Sold out before noon, very frustrating."
+FB-0087,2026-09-10,Riverside Campus,P-201,Barista Oat Drink,1,"The shelf was empty, never available when I want it."
+FB-0088,2026-09-17,Summit Works,P-201,Barista Oat Drink,2,"Out of stock again, could not get it."
+FB-0089,2026-09-24,Northgate Campus,P-201,Barista Oat Drink,4,"Really tasty and fresh, would buy again."
+FB-0090,2026-09-03,Harbour Point,P-201,Barista Oat Drink,5,Great flavour and a good portion for the price.
+FB-0091,2026-09-10,Riverside Campus,P-201,Barista Oat Drink,3,"It was okay, nothing special."
+FB-0092,2026-09-03,Summit Works,P-202,Barista Soy Drink,5,Fresh ingredients and lovely texture.
+FB-0093,2026-09-10,Northgate Campus,P-202,Barista Soy Drink,4,"Really tasty and fresh, would buy again."
+FB-0094,2026-09-17,Harbour Point,P-202,Barista Soy Drink,3,"It was okay, nothing special."
+FB-0095,2026-09-03,Riverside Campus,P-203,Greek Yoghurt Pot,1,"Found it undercooked, very disappointing quality."
+FB-0096,2026-09-10,Summit Works,P-203,Greek Yoghurt Pot,3,Fine for a quick lunch.
+FB-0097,2026-09-03,Northgate Campus,P-204,Fruit Cup,1,The product was not fresh and looked spoiled.
+FB-0098,2026-09-10,Harbour Point,P-204,Fruit Cup,3,"Average option, does the job."
+FB-0099,2026-09-03,Riverside Campus,P-205,Caesar Salad,1,"Found it undercooked, very disappointing quality."
+FB-0100,2026-09-10,Summit Works,P-205,Caesar Salad,3,"It was okay, nothing special."
+FB-0101,2026-09-03,Northgate Campus,P-206,Apple Juice,1,The product was not fresh and looked spoiled.
+FB-0102,2026-09-10,Harbour Point,P-206,Apple Juice,3,Fine for a quick lunch.
+FB-0103,2026-10-03,Riverside Campus,P-201,Barista Oat Drink,1,"Out of stock again, could not get it."
+FB-0104,2026-10-10,Summit Works,P-201,Barista Oat Drink,2,"Sold out before noon, very frustrating."
+FB-0105,2026-10-17,Northgate Campus,P-201,Barista Oat Drink,1,"The shelf was empty, never available when I want it."
+FB-0106,2026-10-24,Harbour Point,P-201,Barista Oat Drink,5,Great flavour and a good portion for the price.
+FB-0107,2026-10-03,Riverside Campus,P-201,Barista Oat Drink,4,"Delicious, my favourite lunch option this week."
+FB-0108,2026-10-10,Summit Works,P-201,Barista Oat Drink,3,Fine for a quick lunch.
+FB-0109,2026-10-03,Northgate Campus,P-202,Barista Soy Drink,4,"Really tasty and fresh, would buy again."
+FB-0110,2026-10-10,Harbour Point,P-202,Barista Soy Drink,5,Great flavour and a good portion for the price.
+FB-0111,2026-10-17,Riverside Campus,P-202,Barista Soy Drink,3,Fine for a quick lunch.
+FB-0112,2026-10-03,Summit Works,P-203,Greek Yoghurt Pot,5,Fresh ingredients and lovely texture.
+FB-0113,2026-10-10,Northgate Campus,P-203,Greek Yoghurt Pot,3,"Average option, does the job."
+FB-0114,2026-10-03,Harbour Point,P-204,Fruit Cup,5,Great flavour and a good portion for the price.
+FB-0115,2026-10-10,Riverside Campus,P-204,Fruit Cup,3,"It was okay, nothing special."
+FB-0116,2026-10-03,Summit Works,P-205,Caesar Salad,5,Fresh ingredients and lovely texture.
+FB-0117,2026-10-10,Northgate Campus,P-205,Caesar Salad,3,Fine for a quick lunch.
+FB-0118,2026-10-03,Harbour Point,P-206,Apple Juice,5,Great flavour and a good portion for the price.
+FB-0119,2026-10-10,Riverside Campus,P-206,Apple Juice,3,"Average option, does the job."
+FB-0120,2026-11-03,Summit Works,P-201,Barista Oat Drink,2,"The shelf was empty, never available when I want it."
+FB-0121,2026-11-10,Northgate Campus,P-201,Barista Oat Drink,1,"Out of stock again, could not get it."
+FB-0122,2026-11-17,Harbour Point,P-201,Barista Oat Drink,2,"Sold out before noon, very frustrating."
+FB-0123,2026-11-24,Riverside Campus,P-201,Barista Oat Drink,4,"Delicious, my favourite lunch option this week."
+FB-0124,2026-11-03,Summit Works,P-201,Barista Oat Drink,5,Fresh ingredients and lovely texture.
+FB-0125,2026-11-10,Northgate Campus,P-201,Barista Oat Drink,3,"Average option, does the job."
+FB-0126,2026-11-03,Harbour Point,P-202,Barista Soy Drink,5,Great flavour and a good portion for the price.
+FB-0127,2026-11-10,Riverside Campus,P-202,Barista Soy Drink,4,"Delicious, my favourite lunch option this week."
+FB-0128,2026-11-17,Summit Works,P-202,Barista Soy Drink,3,"Average option, does the job."
+FB-0129,2026-11-03,Northgate Campus,P-203,Greek Yoghurt Pot,4,"Really tasty and fresh, would buy again."
+FB-0130,2026-11-10,Harbour Point,P-203,Greek Yoghurt Pot,3,"It was okay, nothing special."
+FB-0131,2026-11-03,Riverside Campus,P-204,Fruit Cup,4,"Delicious, my favourite lunch option this week."
+FB-0132,2026-11-10,Summit Works,P-204,Fruit Cup,3,Fine for a quick lunch.
+FB-0133,2026-11-03,Northgate Campus,P-205,Caesar Salad,4,"Really tasty and fresh, would buy again."
+FB-0134,2026-11-10,Harbour Point,P-205,Caesar Salad,3,"Average option, does the job."
+FB-0135,2026-11-03,Riverside Campus,P-206,Apple Juice,4,"Delicious, my favourite lunch option this week."
+FB-0136,2026-11-10,Summit Works,P-206,Apple Juice,3,"It was okay, nothing special."

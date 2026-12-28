@@ -1,0 +1,97 @@
+transaction_id,purchase_date,sku,item_description,vendor_id,site,units,purchase_price,total_amount,currency
+TX-0001,2026-04-03,P-201,Barista Oat Drink,S-01,Northgate Campus,70,1.6,112,EUR
+TX-0002,2026-04-17,P-201,Barista Oat Drink,S-01,Harbour Point,70,1.6,112,EUR
+TX-0003,2026-04-03,P-202,Barista Soy Drink,S-02,Northgate Campus,35,1.5,52.5,EUR
+TX-0004,2026-04-17,P-202,Barista Soy Drink,S-02,Harbour Point,35,1.5,52.5,EUR
+TX-0005,2026-04-03,P-203,Greek Yoghurt Pot,S-02,Northgate Campus,30,1.1,33,EUR
+TX-0006,2026-04-17,P-203,Greek Yoghurt Pot,S-02,Harbour Point,30,1.1,33,EUR
+TX-0007,2026-04-03,P-204,Fruit Cup,S-03,Northgate Campus,30,1.8,54,EUR
+TX-0008,2026-04-17,P-204,Fruit Cup,S-03,Harbour Point,30,1.8,54,EUR
+TX-0009,2026-04-03,P-205,Caesar Salad,S-03,Northgate Campus,30,3.2,96,EUR
+TX-0010,2026-04-17,P-205,Caesar Salad,S-03,Harbour Point,30,3.2,96,EUR
+TX-0011,2026-04-03,P-206,Apple Juice,S-03,Northgate Campus,30,1.2,36,EUR
+TX-0012,2026-04-17,P-206,Apple Juice,S-03,Harbour Point,30,1.2,36,EUR
+TX-0013,2026-05-03,P-201,Barista Oat Drink,S-01,Harbour Point,70,1.6,112,EUR
+TX-0014,2026-05-17,P-201,Barista Oat Drink,S-01,Riverside Campus,70,1.6,112,EUR
+TX-0015,2026-05-03,P-202,Barista Soy Drink,S-02,Harbour Point,35,1.5,52.5,EUR
+TX-0016,2026-05-17,P-202,Barista Soy Drink,S-02,Riverside Campus,35,1.5,52.5,EUR
+TX-0017,2026-05-03,P-203,Greek Yoghurt Pot,S-02,Harbour Point,30,1.1,33,EUR
+TX-0018,2026-05-17,P-203,Greek Yoghurt Pot,S-02,Riverside Campus,30,1.1,33,EUR
+TX-0019,2026-05-03,P-204,Fruit Cup,S-03,Harbour Point,30,1.8,54,EUR
+TX-0020,2026-05-17,P-204,Fruit Cup,S-03,Riverside Campus,30,1.8,54,EUR
+TX-0021,2026-05-03,P-205,Caesar Salad,S-03,Harbour Point,30,3.2,96,EUR
+TX-0022,2026-05-17,P-205,Caesar Salad,S-03,Riverside Campus,30,3.2,96,EUR
+TX-0023,2026-05-03,P-206,Apple Juice,S-03,Harbour Point,30,1.2,36,EUR
+TX-0024,2026-05-17,P-206,Apple Juice,S-03,Riverside Campus,30,1.2,36,EUR
+TX-0025,2026-06-03,P-201,Barista Oat Drink,S-01,Riverside Campus,70,1.6,112,EUR
+TX-0026,2026-06-17,P-201,Barista Oat Drink,S-01,Summit Works,70,1.6,112,EUR
+TX-0027,2026-06-03,P-202,Barista Soy Drink,S-02,Riverside Campus,35,1.5,52.5,EUR
+TX-0028,2026-06-17,P-202,Barista Soy Drink,S-02,Summit Works,35,1.5,52.5,EUR
+TX-0029,2026-06-03,P-203,Greek Yoghurt Pot,S-02,Riverside Campus,30,1.1,33,EUR
+TX-0030,2026-06-17,P-203,Greek Yoghurt Pot,S-02,Summit Works,30,1.1,33,EUR
+TX-0031,2026-06-03,P-204,Fruit Cup,S-03,Riverside Campus,30,1.8,54,EUR
+TX-0032,2026-06-17,P-204,Fruit Cup,S-03,Summit Works,30,1.8,54,EUR
+TX-0033,2026-06-03,P-205,Caesar Salad,S-03,Riverside Campus,30,3.2,96,EUR
+TX-0034,2026-06-17,P-205,Caesar Salad,S-03,Summit Works,30,3.2,96,EUR
+TX-0035,2026-06-03,P-206,Apple Juice,S-03,Riverside Campus,30,1.2,36,EUR
+TX-0036,2026-06-17,P-206,Apple Juice,S-03,Summit Works,30,1.2,36,EUR
+TX-0037,2026-07-03,P-201,Barista Oat Drink,S-01,Summit Works,70,1.6,112,EUR
+TX-0038,2026-07-17,P-201,Barista Oat Drink,S-01,Northgate Campus,70,1.6,112,EUR
+TX-0039,2026-07-03,P-202,Barista Soy Drink,S-02,Summit Works,35,1.5,52.5,EUR
+TX-0040,2026-07-17,P-202,Barista Soy Drink,S-02,Northgate Campus,35,1.5,52.5,EUR
+TX-0041,2026-07-03,P-203,Greek Yoghurt Pot,S-02,Summit Works,30,1.1,33,EUR
+TX-0042,2026-07-17,P-203,Greek Yoghurt Pot,S-02,Northgate Campus,30,1.1,33,EUR
+TX-0043,2026-07-03,P-204,Fruit Cup,S-03,Summit Works,30,1.8,54,EUR
+TX-0044,2026-07-17,P-204,Fruit Cup,S-03,Northgate Campus,30,1.8,54,EUR
+TX-0045,2026-07-03,P-205,Caesar Salad,S-03,Summit Works,30,3.2,96,EUR
+TX-0046,2026-07-17,P-205,Caesar Salad,S-03,Northgate Campus,30,3.2,96,EUR
+TX-0047,2026-07-03,P-206,Apple Juice,S-03,Summit Works,30,1.2,36,EUR
+TX-0048,2026-07-17,P-206,Apple Juice,S-03,Northgate Campus,30,1.2,36,EUR
+TX-0049,2026-08-03,P-201,Barista Oat Drink,S-01,Northgate Campus,70,1.6,112,EUR
+TX-0050,2026-08-17,P-201,Barista Oat Drink,S-01,Harbour Point,70,1.6,112,EUR
+TX-0051,2026-08-03,P-202,Barista Soy Drink,S-02,Northgate Campus,35,1.5,52.5,EUR
+TX-0052,2026-08-17,P-202,Barista Soy Drink,S-02,Harbour Point,35,1.5,52.5,EUR
+TX-0053,2026-08-03,P-203,Greek Yoghurt Pot,S-02,Northgate Campus,30,1.1,33,EUR
+TX-0054,2026-08-17,P-203,Greek Yoghurt Pot,S-02,Harbour Point,30,1.1,33,EUR
+TX-0055,2026-08-03,P-204,Fruit Cup,S-03,Northgate Campus,30,1.8,54,EUR
+TX-0056,2026-08-17,P-204,Fruit Cup,S-03,Harbour Point,30,1.8,54,EUR
+TX-0057,2026-08-03,P-205,Caesar Salad,S-03,Northgate Campus,30,3.2,96,EUR
+TX-0058,2026-08-17,P-205,Caesar Salad,S-03,Harbour Point,30,3.2,96,EUR
+TX-0059,2026-08-03,P-206,Apple Juice,S-03,Northgate Campus,30,1.2,36,EUR
+TX-0060,2026-08-17,P-206,Apple Juice,S-03,Harbour Point,30,1.2,36,EUR
+TX-0061,2026-09-03,P-201,Barista Oat Drink,S-01,Harbour Point,70,1.6,112,EUR
+TX-0062,2026-09-17,P-201,Barista Oat Drink,S-01,Riverside Campus,70,1.6,112,EUR
+TX-0063,2026-09-03,P-202,Barista Soy Drink,S-02,Harbour Point,35,1.5,52.5,EUR
+TX-0064,2026-09-17,P-202,Barista Soy Drink,S-02,Riverside Campus,35,1.5,52.5,EUR
+TX-0065,2026-09-03,P-203,Greek Yoghurt Pot,S-02,Harbour Point,30,1.1,33,EUR
+TX-0066,2026-09-17,P-203,Greek Yoghurt Pot,S-02,Riverside Campus,30,1.1,33,EUR
+TX-0067,2026-09-03,P-204,Fruit Cup,S-03,Harbour Point,30,1.8,54,EUR
+TX-0068,2026-09-17,P-204,Fruit Cup,S-03,Riverside Campus,30,1.8,54,EUR
+TX-0069,2026-09-03,P-205,Caesar Salad,S-03,Harbour Point,30,3.2,96,EUR
+TX-0070,2026-09-17,P-205,Caesar Salad,S-03,Riverside Campus,30,3.2,96,EUR
+TX-0071,2026-09-03,P-206,Apple Juice,S-03,Harbour Point,30,1.2,36,EUR
+TX-0072,2026-09-17,P-206,Apple Juice,S-03,Riverside Campus,30,1.2,36,EUR
+TX-0073,2026-10-03,P-201,Barista Oat Drink,S-01,Riverside Campus,70,1.6,112,EUR
+TX-0074,2026-10-17,P-201,Barista Oat Drink,S-01,Summit Works,70,1.6,112,EUR
+TX-0075,2026-10-03,P-202,Barista Soy Drink,S-02,Riverside Campus,35,1.5,52.5,EUR
+TX-0076,2026-10-17,P-202,Barista Soy Drink,S-02,Summit Works,35,1.5,52.5,EUR
+TX-0077,2026-10-03,P-203,Greek Yoghurt Pot,S-02,Riverside Campus,30,1.1,33,EUR
+TX-0078,2026-10-17,P-203,Greek Yoghurt Pot,S-02,Summit Works,30,1.1,33,EUR
+TX-0079,2026-10-03,P-204,Fruit Cup,S-03,Riverside Campus,30,1.8,54,EUR
+TX-0080,2026-10-17,P-204,Fruit Cup,S-03,Summit Works,30,1.8,54,EUR
+TX-0081,2026-10-03,P-205,Caesar Salad,S-03,Riverside Campus,30,3.2,96,EUR
+TX-0082,2026-10-17,P-205,Caesar Salad,S-03,Summit Works,30,3.2,96,EUR
+TX-0083,2026-10-03,P-206,Apple Juice,S-03,Riverside Campus,30,1.2,36,EUR
+TX-0084,2026-10-17,P-206,Apple Juice,S-03,Summit Works,30,1.2,36,EUR
+TX-0085,2026-11-03,P-201,Barista Oat Drink,S-01,Summit Works,70,1.6,112,EUR
+TX-0086,2026-11-17,P-201,Barista Oat Drink,S-01,Northgate Campus,70,1.6,112,EUR
+TX-0087,2026-11-03,P-202,Barista Soy Drink,S-02,Summit Works,35,1.5,52.5,EUR
+TX-0088,2026-11-17,P-202,Barista Soy Drink,S-02,Northgate Campus,35,1.5,52.5,EUR
+TX-0089,2026-11-03,P-203,Greek Yoghurt Pot,S-02,Summit Works,30,1.1,33,EUR
+TX-0090,2026-11-17,P-203,Greek Yoghurt Pot,S-02,Northgate Campus,30,1.1,33,EUR
+TX-0091,2026-11-03,P-204,Fruit Cup,S-03,Summit Works,30,1.8,54,EUR
+TX-0092,2026-11-17,P-204,Fruit Cup,S-03,Northgate Campus,30,1.8,54,EUR
+TX-0093,2026-11-03,P-205,Caesar Salad,S-03,Summit Works,30,3.2,96,EUR
+TX-0094,2026-11-17,P-205,Caesar Salad,S-03,Northgate Campus,30,3.2,96,EUR
+TX-0095,2026-11-03,P-206,Apple Juice,S-03,Summit Works,30,1.2,36,EUR
+TX-0096,2026-11-17,P-206,Apple Juice,S-03,Northgate Campus,30,1.2,36,EUR

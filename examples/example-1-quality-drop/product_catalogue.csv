@@ -1,0 +1,7 @@
+product_id,product_name,category,subcategory,supplier_code,list_price,currency,status
+P-101,Vegetable Lasagne,Ready Meals,Pasta,S-01,3.9,EUR,active
+P-102,Chicken Curry Bowl,Ready Meals,Rice,S-02,4.2,EUR,active
+P-103,Tomato Soup,Ready Meals,Soup,S-02,2.1,EUR,active
+P-104,Club Sandwich,Sandwiches,Sandwiches,S-03,2.8,EUR,active
+P-105,Butter Croissant,Bakery,Pastries,S-03,0.9,EUR,active
+P-106,Seeded Loaf,Bakery,Bread,S-03,1.4,EUR,active

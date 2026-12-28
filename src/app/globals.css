@@ -1,0 +1,297 @@
+@import "tailwindcss";
+
+@theme {
+  /* The accent comes from branding.json (src/lib/branding.ts sets --color-brand on <html>).
+     Everything else is a neutral slate ramp; the tints below are mixed from the accent. */
+  --color-brand: #2d5f8b;
+  --color-brand-strong: color-mix(in oklab, var(--color-brand) 78%, black);
+  --color-brand-soft: color-mix(in oklab, var(--color-brand) 9%, white);
+  --color-brand-line: color-mix(in oklab, var(--color-brand) 30%, white);
+  --color-brand-on-dark: color-mix(in oklab, var(--color-brand) 45%, white);
+  --color-rail: #1c2330;
+  --color-accent: #b42318;
+  --color-accent-strong: #912018;
+  --color-accent-soft: #fdecea;
+  --color-navy: #1e293b;
+  --color-ink: #111827;
+  --color-muted: #4b5563;
+  --color-line: #e3e6eb;
+  --color-canvas: #f5f6f8;
+  --color-slip: color-mix(in oklab, var(--color-brand) 5%, #f8fafc);
+  --color-slip-line: color-mix(in oklab, var(--color-brand) 45%, #94a3b8);
+  --color-warn: #875100;
+  --color-warn-soft: #fdf2dc;
+  --color-good: #0d7250;
+  --color-good-soft: #e3f6ee;
+  --color-violet: #5f35bd;
+  --color-violet-soft: #f0eafd;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-literata), ui-serif, Georgia, serif;
+  --radius-sm: 5px;
+  --radius-md: 7px;
+  --radius-lg: 9px;
+  --radius-xl: 14px;
+  --shadow-panel: 0 1px 2px rgb(15 23 42 / 0.04), 0 10px 28px -18px rgb(15 23 42 / 0.2);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scrollbar-color: #b8bec8 transparent;
+  scrollbar-width: thin;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  caret-color: var(--color-brand);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+  line-height: 1.25;
+}
+
+a {
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-brand) 22%, white);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+.tabular,
+table,
+dd {
+  font-variant-numeric: tabular-nums;
+}
+
+.recharts-wrapper :focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ---- Rail: the current item is a tab that joins the sheet ---- */
+
+.rail :focus-visible,
+.cover :focus-visible,
+.on-navy :focus-visible {
+  outline-color: #fff;
+}
+
+.tab {
+  color: rgb(255 255 255 / 0.84);
+  transition: background-color 0.15s, color 0.15s;
+}
+.tab:hover {
+  background: rgb(255 255 255 / 0.09);
+  color: #fff;
+}
+.tab[aria-current="page"] {
+  background: var(--color-brand);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 8px 18px -10px color-mix(in oklab, var(--color-brand) 85%, transparent);
+}
+
+.rail {
+  background: linear-gradient(180deg, #1f2734 0%, #181e29 100%);
+}
+
+/* the soft sweep under the welcome screen, in the accent colour */
+.wave {
+  position: absolute;
+  inset-inline: 0;
+  /* an absolutely placed svg otherwise takes the width of its viewBox and widens the page */
+  width: 100%;
+  bottom: 0;
+  height: 7rem;
+  pointer-events: none;
+}
+
+/* ---- Cover: the welcome screen takes the whole window on the dark rail colour ---- */
+
+.page-col:has(.cover) {
+  background: var(--color-rail);
+  color: #fff;
+}
+.page-col:has(.cover) > footer {
+  border-color: rgb(255 255 255 / 0.18);
+  color: rgb(255 255 255 / 0.72);
+}
+.shell:has(.cover) .tab[aria-current="page"] {
+  background: rgb(255 255 255 / 0.14);
+  color: #fff;
+}
+.shell:has(.cover) .tab[aria-current="page"]:focus-visible {
+  outline-color: #fff;
+}
+.page-col:has(.cover) > header {
+  display: none;
+}
+
+/* ---- Provenance: what a model wrote never looks like what was computed ---- */
+
+.ai-panel {
+  background: var(--color-slip);
+  border: 1.5px dashed var(--color-slip-line);
+  box-shadow: none;
+}
+.ai-panel > .sheet-head {
+  border-bottom: 1.5px dashed var(--color-slip-line);
+}
+.ai-voice {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  line-height: 1.62;
+}
+.ai-voice :is(h2, h3, th, button, a, .sans) {
+  font-family: var(--font-sans);
+}
+.stamp {
+  display: inline-block;
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+  padding: 0.0625rem 0.4375rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--color-brand);
+  rotate: -1.5deg;
+}
+
+/* ---- Signal trace ---- */
+
+@keyframes trace-draw {
+  from {
+    stroke-dashoffset: 100;
+  }
+}
+@keyframes trace-run {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes dot-land {
+  from {
+    opacity: 0;
+    scale: 0.2;
+  }
+}
+@keyframes dot-ring {
+  0%,
+  78% {
+    opacity: 0;
+    scale: 1;
+  }
+  80% {
+    opacity: 0.7;
+    scale: 1;
+  }
+  100% {
+    opacity: 0;
+    scale: 3.2;
+  }
+}
+.trace-live .trace-line {
+  stroke-dasharray: 100;
+  animation: trace-draw 1.1s var(--ease-out-expo) backwards;
+}
+.trace-live .trace-pulse {
+  stroke-dasharray: 2.5 97.5;
+  animation: trace-run 3.2s linear infinite;
+}
+.trace-pulse {
+  display: none;
+}
+.trace-live .trace-pulse {
+  display: inline;
+}
+.trace-live .trace-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dot-land 0.5s var(--ease-out-expo) 1.5s backwards;
+}
+.trace-ring {
+  display: none;
+}
+.trace-live .trace-ring {
+  display: inline;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dot-ring 3.2s linear 1.9s infinite backwards;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+.enter {
+  animation: rise 0.25s var(--ease-out-expo);
+}
+
+/* live fill after a load: steps tick, then sections appear one after another */
+.fill-in {
+  animation: rise 0.32s var(--ease-out-expo) both;
+}
+@keyframes tick {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+.fill-tick {
+  animation: tick 0.2s var(--ease-out-expo) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .trace-live .trace-pulse,
+  .trace-live .trace-ring {
+    display: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  body {
+    background: #fff;
+    font-size: 10.5pt;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-flat {
+    box-shadow: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+  }
+  section,
+  tr {
+    break-inside: avoid;
+  }
+}
